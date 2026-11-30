@@ -1,0 +1,10 @@
+{
+  "name": "inline-translate",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Chrome extension: select text and it switches between English and Indonesian in place.",
+  "scripts": {
+    "test": "node --test \"tests/*.test.js\"",
+    "zip": "mkdir -p dist && rm -f dist/inline-translate-$npm_package_version.zip && zip -r dist/inline-translate-$npm_package_version.zip manifest.json background.js content.js content.css lang.js translator.js popup.html popup.css popup.js icons"
+  }
+}

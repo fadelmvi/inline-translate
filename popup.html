@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Inline Translate</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header>
+      <img src="icons/icon32.png" alt="" width="20" height="20" />
+      <h1>Inline Translate</h1>
+      <label class="switch" title="Turn on or off">
+        <input id="enabled" type="checkbox" />
+        <span></span>
+      </label>
+    </header>
+
+    <fieldset id="targets">
+      <legend>Translate selected text</legend>
+      <label class="option">
+        <input type="radio" name="target" value="auto" />
+        <span>
+          <strong>Automatically</strong>
+          <small>English → Indonesian, Indonesian → English</small>
+        </span>
+      </label>
+      <label class="option">
+        <input type="radio" name="target" value="id" />
+        <span>
+          <strong>Into Indonesian</strong>
+          <small>Always, whatever the selected text is in</small>
+        </span>
+      </label>
+      <label class="option">
+        <input type="radio" name="target" value="en" />
+        <span>
+          <strong>Into English</strong>
+          <small>Always, whatever the selected text is in</small>
+        </span>
+      </label>
+    </fieldset>
+
+    <div id="engine" class="engine">Checking the translator…</div>
+    <p class="hint"><kbd id="shortcut">Alt+T</kbd> turns it on or off on every page.</p>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

@@ -1,0 +1,15 @@
+/* The translated words, in place of the selected text. A custom element, so page styles for spans
+   don't reach it. */
+it-mark {
+  display: inline !important;
+  color: inherit !important;
+  background: rgba(255, 166, 0, 0.28) !important;
+  border-radius: 3px;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+/* Still being translated: the selected words, highlighted like a selection. */
+it-mark[data-state="pending"] {
+  background: rgba(56, 132, 255, 0.28) !important;
+}
