@@ -44,14 +44,18 @@ The extension makes no network requests. Translation uses Chrome's built-in on-d
 
 ## Privacy policy URL
 
-https://github.com/fadelmvi/inline-translate/blob/main/PRIVACY.md (after the repository is pushed)
+https://github.com/fadelmvi/inline-translate/blob/main/PRIVACY.md
 
 ## Store assets
 
-- Screenshots (1280×800): `store/screenshot-1-english-to-indonesian.png`, `store/screenshot-2-indonesian-to-english.png`, `store/screenshot-3-settings.png`.
+- Package: `dist/inline-translate-<version>.zip` from `npm run zip`.
 - Icon (128×128): `icons/icon128.png`.
+- Screenshots (1280×800): `store/screenshot-1-english-to-indonesian.png`, `store/screenshot-2-indonesian-to-english.png`, `store/screenshot-3-settings.png`.
+- Small promo tile (440×280): `store/promo-small-440x280.png`.
 
-## Still needed
+## Dashboard fields
 
-- The developer account (one-time USD 5 registration) and its public developer name and contact details in the Chrome Web Store dashboard.
-- Pushing the repository so the privacy policy URL works.
+- Category: Tools.
+- Language: English.
+- Homepage URL: https://github.com/fadelmvi/inline-translate
+- Support URL: https://github.com/fadelmvi/inline-translate/issues
